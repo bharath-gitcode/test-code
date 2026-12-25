@@ -8,16 +8,16 @@ A small Python learning project made of standalone scripts. It uses only the sta
 
 - `SimpleMath.py`: arithmetic functions, plus a demo under `if __name__ == "__main__":`
 - `HelloWorld.py`: a single `print` statement that runs on import
-
-The git root is this `source/` folder. The parent `Utilities/` folder holds the IntelliJ project files and is not under version control.
+- `hello_world.py`: a reusable `greet(name)` function (separate from `HelloWorld.py`)
 
 ## Commands
 
-Run from this folder:
+Run from the repository root:
 
 ```
 python SimpleMath.py
 python HelloWorld.py
+python hello_world.py
 ```
 
 Check a single function without running the demo:
@@ -28,5 +28,5 @@ python -c "import SimpleMath as m; print(m.power(2, 3))"
 
 ## Conventions in SimpleMath.py
 
-- `divide`, `modulus` and `power` return `None` when the result is undefined (such as division by zero) instead of raising an error. `power` also returns `None` for complex results and float overflow.
+- `divide`, `modulus` and `power` return `None` when the result is undefined (such as division by zero) instead of raising an error. `power` also returns `None` for complex results and float overflow, but integer results are exact and have no size limit.
 - Each function has a matching pair of `print` lines in the demo block: a label, then the result.

@@ -16,7 +16,10 @@ def modulus(x, y):
     return x % y if y != 0 else None
 
 def power(x, y):
-    """Return x ** y, or None if it is undefined, not real, or too large for a float."""
+    """Return x ** y, or None if it is undefined, not real, or overflows a float.
+
+    Integer results are exact and have no size limit, so very large exponents can be slow.
+    """
     if x == 0 and y < 0:
         return None
     try:
